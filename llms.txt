@@ -1,0 +1,17 @@
+# SilenStoreX
+
+> SilenStoreX (also called SilencoreX Store) is the official online store of SilencoreX, run by Sufiyan in Mumbai, India. It sells physical products and instant digital downloads such as website templates, graphics and ebooks. Prices are in INR and payment is by UPI.
+
+## Pages
+
+- [Store home](https://silencorex.github.io/SilenStoreX/)
+- [Privacy policy](https://silencorex.github.io/SilenStoreX/privacy.html)
+- [Terms of service](https://silencorex.github.io/SilenStoreX/terms.html)
+- [Refunds and delivery](https://silencorex.github.io/SilenStoreX/refund.html)
+
+## Contact
+
+- Email: arhaansvp00@gmail.com
+- WhatsApp: +91 90823 16590
+- Instagram: https://instagram.com/sufiyan.xf
+- Portfolio: https://silencorex.github.io/Portfolio/
